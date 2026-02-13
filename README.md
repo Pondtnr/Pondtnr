@@ -18,12 +18,15 @@
 IT Support Skills: Troubleshooting, Networking 
 </p>
 
-### 📊 My GitHub Stats
+### 🌐 Connect with me
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pondtnr&show_icons=true&theme=radical" alt="Pond's GitHub stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pondtnr&layout=compact&theme=radical" alt="Top Langs" height="150" />
+  <a href="https://www.facebook.com/pond.unspecialme/" target="blank">
+    <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="facebook" />
+  </a>
+  <a href="[https://instagram.com/YOUR_INSTAGRAM_ID](https://www.instagram.com/pondtnr_?fbclid=IwY2xjawP7gPdleHRuA2FlbQIxMABicmlkETJINWZYRXFaQ2lXVmxCNUE2c3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHvrDN2dEyNHJxQV_annQ9ufA4pyCyQl-gXEzYHP0L3H2DXHa4aPDITZIHa0x_aem_TFVWkVSm-Rtp98r3ECSKJg)" target="blank">
+    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="instagram" />
+  </a>
 </p>
-
 
 
 ###
